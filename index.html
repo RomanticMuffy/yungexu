@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[muffy] Yung Exu ✦</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oranienbaum&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <article>
+        <h1>✦ Discografia do Yung Exu ✦
+            <br>(meus albuns favoritos)</h1>
+        <center>
+        <img src = "img/yungexu.jpg" style="border: 1px solid rgb(255, 0, 0)">
+        </center>
+        
+        <div class="intro-text">
+            <p>Yung Exu é um produtor e cantor independente da Baixada Santista. Também conhecido por outros nomes, como DJ Loquendo, ele é um dos criadores do grupo musical Slaxxergang. Desde o início de sua carreira, Yung Exu tem se destacado pela inovação musical, sempre trazendo uma sonoridade diferente da vista no mainstream — explorando desde gêneros como sigilkore até criações únicas que permanecem exclusivas ao cenário underground do ciclo da Slaxxergang.
+            </p>
+            <img src="img/seta-para-baixo.png" style="width: 50px; height: 50px; filter: invert(1)">
+        </div>
+        
+        <div class="attraction">
+            <img class="attraction-image" src="img/bg.gif">
+            <div class="attraction-content">
+                <div class="album-cover-container">
+                    <img class="album-cover" src="img/alb2.png" alt="Album Cover">
+                </div>
+                <h2>SEM CORAÇÃO</h2>
+                <p>Ano de laçamento: 2024</p>
+                <p>Gêneros: Snuffcore, LOFI, e Emo.</p>
+            </div>
+            <a href="https://soundcloud.com/yungexu/sets/sem-coracao" target="_blank" class="play-button">▶</a>
+        </div>
+
+        <div class="attraction">
+            <img class="attraction-image" src="img/bg.gif">
+            <div class="attraction-content">
+                <div class="album-cover-container">
+                    <img class="album-cover" src="img/alb1.png" alt="Album Cover">
+                </div>
+                <h2>POR FAVOR ME PARE</h2>
+                <p>Ano de laçamento: 2024</p>
+                <p>Gêneros: Snuffcore, Rock Experimental, Metal, e Rock Emo.</p>
+            </div>
+            <a href="https://soundcloud.com/yungexu/sets/por-favor-me-pare" target="_blank" class="play-button">▶</a>
+        </div>
+        
+                <div class="attraction">
+            <img class="attraction-image" src="img/bg.gif">
+            <div class="attraction-content">
+                <div class="album-cover-container">
+                    <img class="album-cover" src="img/alb3.png" alt="Album Cover">
+                </div>
+                <h2>NORMIES GET OUT</h2>
+                <p>Ano de laçamento: 2023</p>
+                <p>Gêneros: Snuffcore, pluggnb, e sigilkore.</p>
+            </div>
+            <a href="https://soundcloud.com/yungexu/sets/normiesout" target="_blank" class="play-button">▶</a>
+        </div>
+
+        <div class="feedback-section">
+            <h2>✦ ✦ ✦ ✦ ✦</h2>
+            <form id="feedbackForm">
+                <textarea id="feedbackText" placeholder="Mande o que vc achou..." required></textarea>
+                <button type="submit">Envie ai o seu feedback</button>
+            </form>
+        </div>
+        
+        <footer>
+            <p>
+                Direitos reservados pro Muffy
+                <img src="https://i.gifer.com/origin/49/49f42bc5e918c4ac9a1eab662d7a5fde_w200.gif" alt="Muffy" style="vertical-align: middle; width: 30px; height: 30px;">
+            </p>
+        </footer>
+    </article>
+    
+    
+    <div id="confirmationPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+            <p>Seu feedback foi enviado com sucesso!</p>
+        </div>
+    </div>
+    
+    <script>
+        
+        document.body.style.cursor = 'url("img/cursor\\ branco.cur"), auto';
+        
+        
+        const allElements = document.querySelectorAll('*');
+        allElements.forEach(element => {
+            element.style.cursor = 'url("img/cursor\\ branco.cur"), auto';
+        });
+        
+        document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const feedbackText = document.getElementById('feedbackText').value;
+            
+           
+            document.getElementById('confirmationPopup').style.display = 'block';
+            
+           
+            document.getElementById('feedbackForm').reset();
+        });
+        
+       
+        function closePopup() {
+            document.getElementById('confirmationPopup').style.display = 'none';
+        }
+        
+        
+        window.onclick = function(event) {
+            const popup = document.getElementById('confirmationPopup');
+            if (event.target == popup) {
+                popup.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>

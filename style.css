@@ -1,0 +1,237 @@
+body {
+    font-family: 'Oranienbaum', 'Georgia', 'Times New Roman', serif;
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    cursor: url('img/cursor\ branco.cur'), auto;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+* {
+    cursor: url('img/cursor\ branco.cur'), auto;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+article {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3em;
+    margin: 30px 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    letter-spacing: 2px;
+}
+
+.intro-text {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+    text-align: center;
+    font-size: 1.2em;
+    
+}
+
+.attraction {
+    position: relative;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.attraction-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.attraction-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    padding: 60px 40px 30px;
+    color: white;
+}
+
+.album-cover-container {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 0 0 20px 0;
+    border: 1px solid rgb(255, 0, 0);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.album-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.attraction h2 {
+    font-size: 2.5em;
+    margin: 0 0 15px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    text-align: left;
+    clear: right;
+}
+
+.attraction p {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 0;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    text-align: left;
+}
+
+.feedback-section {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.feedback-section h2 {
+    font-size: 2em;
+    margin: 0 0 20px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    letter-spacing: 1px;
+}
+
+#feedbackText {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    font-family: 'Oranienbaum', 'Georgia', 'Times New Roman', serif;
+    font-size: 1.1em;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    color: white;
+    resize: vertical;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+#feedbackText:focus {
+    outline: none;
+    border-color: rgba(255, 255, 255, 0.6);
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+button[type="submit"] {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 12px 30px;
+    font-family: 'Oranienbaum', 'Georgia', 'Times New Roman', serif;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: url('img/cursor\ branco.cur'), pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+}
+
+button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.popup-content {
+    background-color: #1a1a1a;
+    margin: 15% auto;
+    padding: 30px;
+    border: 1px solid #444;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: url('img/cursor\ branco.cur'), pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: white;
+    text-decoration: none;
+}
+
+.popup-content p {
+    font-size: 1.3em;
+    margin: 15px 0 0;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: black;
+    color: #aaa;
+    font-size: 1em;
+    margin-top: 0;
+}
+
+/* Play button styling - positioned at bottom right */
+.play-button {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+    border: 2px solid white;
+    z-index: 10;
+}
+
+.play-button:hover {
+    background-color: rgba(255, 0, 0, 0.7);
+    transform: scale(1.1);
+}
